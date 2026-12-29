@@ -1,4 +1,4 @@
-<details open> 
+
   <p align="left">
     <a href="https://github.com/JayHeng/pzh-mcu-bi-weekly"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JayHeng&repo=pzh-mcu-bi-weekly&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="pzh-mcu-bi-weekly"></a>
     <a href="https://github.com/JayHeng/NXP-MCUBootUtility"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JayHeng&repo=NXP-MCUBootUtility&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="NXP-MCUBootUtility"></a>
@@ -16,4 +16,3 @@
     <a href="https://github.com/JayHeng/RT-VRA"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JayHeng&repo=RT-VRA&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="RT-VRA"></a>
     <a href="https://github.com/JayHeng/RT-Mp4Player"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=JayHeng&repo=RT-Mp4Player&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="RT-Mp4Player"></a>
   </p>
-</details>
